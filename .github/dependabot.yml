@@ -9,16 +9,28 @@ version: 2
 updates:
   - package-ecosystem: "github-actions" # See documentation for possible values
     directory: "/" # Location of package manifests
-    open-pull-requests-limit: 0
+    open-pull-requests-limit: 3
+    groups:
+      all-github-actions-see-documentation-for-possible-values:
+        patterns:
+          - "*"
     schedule:
       interval: "weekly"
   - package-ecosystem: "gomod"
     directory: "/"
-    open-pull-requests-limit: 0
+    open-pull-requests-limit: 3
+    groups:
+      all-gomod:
+        patterns:
+          - "*"
     schedule:
       interval: "weekly"
   - package-ecosystem: "npm"
     directory: "/frontend"
-    open-pull-requests-limit: 0
+    open-pull-requests-limit: 3
+    groups:
+      all-npm:
+        patterns:
+          - "*"
     schedule:
       interval: "weekly"
