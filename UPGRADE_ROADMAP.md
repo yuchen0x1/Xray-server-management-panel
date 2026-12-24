@@ -184,7 +184,7 @@
 
 - 所属模块：数据库 restore。
 - 当前问题：文档提醒同主版本恢复，但上传阶段缺少结构化兼容报告。
-- 依据：`docs/content/docs/en/operations/backup-restore.mdx` 的跨版本限制说明。
+- 依据：`docs/content/docs/en/operations/backup-restore.mdxx` 的跨版本限制说明。
 - 对标参考：PostgreSQL migration 工具和 Cockpit 的操作前检查。
 - 参考实现：读取备份版本、schema、数据库类型和需要的迁移列表。
 - 改进方案：恢复前返回兼容级别、风险项和确认文本。
@@ -649,7 +649,7 @@
 
 - 所属模块：docs。
 - 当前问题：文档已有安装、备份、排障和多节点页面，但没有按症状统一索引所有新任务状态。
-- 依据：`docs/architecture.md`、`docs/content/docs/en/help/troubleshooting.mdx`。
+- 依据：`docs/architecture.md`、`docs/content/docs/en/help/troubleshooting.mdxx`。
 - 对标参考：Cockpit、Netdata 的故障上下文和 Uptime Kuma 的探针解释。
 - 参考实现：症状 → 检查命令 → 日志字段 → 恢复动作 → 回滚点。
 - 改进方案：补充 updater、LDAP、node sync、MTProto、订阅 304 和 metrics 章节。

@@ -94,7 +94,7 @@ Useful scripts:
 | `pnpm lint`      | Run ESLint                                    |
 | `pnpm test`      | Run unit tests (Vitest)                       |
 
-See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for the full list and project conventions.
+See [`CONTRIBUTING.md`](../CONTRIBUTING.md) for the full list and project conventions.
 
 ## Project structure
 
@@ -126,7 +126,7 @@ The site builds for two targets:
 ## Contributing
 
 Contributions are welcome! Setup, scripts, and project conventions live in
-[`CONTRIBUTING.md`](./CONTRIBUTING.md).
+[`CONTRIBUTING.md`](../CONTRIBUTING.md).
 
 ## License
 

@@ -65,7 +65,7 @@
 
 - 节点协同：远程节点列表、健康状态、证书、节点升级、节点侧入站与订阅链接处理。
 - 运维监控：系统状态、CPU / 内存 / 网络历史、Xray observatory 指标、日志、数据库备份恢复、证书工具、Fail2ban、Telegram 与邮件通知。
-- 备份保护：SQLite 下载使用一致性快照；恢复前显示文件名与覆盖确认，拒绝空文件及同时进行的重复恢复。详见[备份与恢复](docs/content/docs/zh/operations/backup-restore.mdx)。
+- 备份保护：SQLite 下载使用一致性快照；恢复前显示文件名与覆盖确认，拒绝空文件及同时进行的重复恢复。详见[备份与恢复](docs/content/docs/zh/operations/backup-restore.mdxx)。
 
 ### 开发者友好
 
@@ -255,7 +255,7 @@ Go 二进制本身也提供若干子命令，适合源码构建或容器内维�
 
 ## 十、环境变量
 
-默认配置来自数据库与运行环境。常用环境变量如下，完整说明请参阅 `docs/content/docs/en/reference/env-vars.mdx`。
+默认配置来自数据库与运行环境。常用环境变量如下，完整说明请参阅 `docs/content/docs/en/reference/env-vars.mdxx`。
 
 | 变量 | 说明 |
 | --- | --- |
@@ -303,7 +303,7 @@ export XUI_DB_DSN="postgres://xui:password@127.0.0.1:5432/xui?sslmode=disable"
 x-ui migrate-db -dsn "postgres://xui:password@127.0.0.1:5432/xui?sslmode=disable"
 ```
 
-如需导出或恢复，请查看 `main.go` 中 `migrate-db` 子命令的 `-dump`、`-restore`、`-out` 参数，以及 `docs/content/docs/en/reference/database.mdx`。
+如需导出或恢复，请查看 `main.go` 中 `migrate-db` 子命令的 `-dump`、`-restore`、`-out` 参数，以及 `docs/content/docs/en/reference/database.mdxx`。
 
 ## 十二、本地开发与构建
 
@@ -312,7 +312,7 @@ x-ui migrate-db -dsn "postgres://xui:password@127.0.0.1:5432/xui?sslmode=disable
 - Go `1.27.4` 或更新版本（以 `go.mod` 为准）。
 - Node.js `>=24.0.0`，npm `>=10.0.0`，建议使用仓库 `.nvmrc`。
 - 运行 SQLite 相关 Go 测试或 race detector 时，需要可用的 C 编译器。
-- 文档站使用 pnpm，`docs/package.json` 声明 `pnpm@11.15.1`。
+- 文档站使用 pnpm，`docs/package.jsonon` 声明 `pnpm@11.15.1`。
 
 后端默认监听 `2053`。前端 Vite 开发服务器固定使用 `5173`，并把面板 API、登录、WebSocket 等请求代理到 `http://localhost:2053`。
 
